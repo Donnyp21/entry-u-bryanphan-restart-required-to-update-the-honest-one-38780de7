@@ -1,24 +1,15 @@
-"""Restart Required: The Font Fix Waited for Your Tabs.
+"""Honest restart-required one-liner for make.fun."""
 
-A one-liner entry for the make.fun restart-required bounty: the honest
-update notice every computer owes its owner.
-"""
 
 LINE = (
-    "Restart required: we waited until you typed your password and opened "
-    "all 40 unsaved tabs, because installing this font fix in private "
-    "felt too easy."
+    "Restart required: the update is ready, your 47 tabs are not, "
+    "and somehow I'm the one asking for patience."
 )
 
 
-def entry_line() -> str:
-    """Return the one-liner exactly as submitted."""
-    return LINE
-
-
 def main() -> None:
-    """Print the entry line."""
-    print(entry_line())
+    assert len(LINE) <= 160, len(LINE)
+    print(LINE)
 
 
 if __name__ == "__main__":
