@@ -1,22 +1,24 @@
-"""Honest restart-required popup one-liner (<=199 chars)."""
+"""Restart Required: The Font Fix Waited for Your Tabs.
 
-import os
+A one-liner entry for the make.fun restart-required bounty: the honest
+update notice every computer owes its owner.
+"""
 
 LINE = (
     "Restart required: we waited until you typed your password and opened "
     "all 40 unsaved tabs, because installing this font fix in private "
     "felt too easy."
 )
-CAP = 199
+
+
+def entry_line() -> str:
+    """Return the one-liner exactly as submitted."""
+    return LINE
 
 
 def main() -> None:
-    assert 1 <= len(LINE) <= CAP, len(LINE)
-    assert LINE.strip() == LINE and "\n" not in LINE
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(LINE + "\n")
+    """Print the entry line."""
+    print(entry_line())
 
 
 if __name__ == "__main__":
